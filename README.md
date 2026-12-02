@@ -1,16 +1,57 @@
-## Hi there 👋
+# Jui-Yu Chang
 
-<!--
-**changluise3-wq/changluise3-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of Information Technology (Data Analytics) student at the University of Technology Sydney (UTS) with 3 years of experience in software development.
 
-Here are some ideas to get you started:
+Experienced in:
+- SQL Server
+- ERP & CRM Systems
+- API Integration
+- C# / .NET Development
+- Business Process Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building expertise in:
+- Data Analytics
+- Power BI
+- Tableau
+- Python
+- Data Visualization
+
+## Featured Projects
+
+### Hotel Booking Demand Analysis
+- Analyzed hotel booking data using Tableau and Excel.
+- Identified booking trends, cancellation patterns, and customer segments.
+- Developed interactive dashboards to support decision-making.
+
+### Australian Export Trade Analysis
+- Analyzed Australian export data using Tableau and Excel.
+- Evaluated export trends and product category performance.
+- Created dashboards and forecasting visualizations to communicate insights.
+
+## Technical Skills
+
+**Data Analytics**
+- SQL
+- Python
+- Power BI
+- Tableau
+- Data Analysis
+- Data Visualization
+
+**Database**
+- Microsoft SQL Server
+- Database Design
+
+**Programming**
+- C#
+- .NET / ASP.NET
+
+**Tools**
+- Excel
+- Git
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/luisechang-2980861b8
+
+Email: changluise3@gmail.com
