@@ -52,6 +52,6 @@ Currently building expertise in:
 
 ## Contact
 
-LinkedIn: www.linkedin.com/in/luisechang-2980861b8
+LinkedIn: [www.linkedin.com/in/luisechang-2980861b8](https://www.linkedin.com/feed/update/urn:li:activity:7509221584419704832/)
 
 Email: changluise3@gmail.com
